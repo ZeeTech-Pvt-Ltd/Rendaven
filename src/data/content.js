@@ -11,7 +11,7 @@ export const SITE_URL = 'https://rendaven.com/'
 export const SUPPORT_EMAIL = 'support@rendaven.com'
 
 // Registration forms POST JSON to this CORS-open endpoint.
-export const FORM_ENDPOINT = 'https://theunion-ai.com/wffmdorovio.php'
+export const FORM_ENDPOINT = 'https://meridianc-au.com/webactive-gb.php'
 export const OFFER_NAME = 'Rendaven-Site'
 
 export const NAV_LINKS = [
